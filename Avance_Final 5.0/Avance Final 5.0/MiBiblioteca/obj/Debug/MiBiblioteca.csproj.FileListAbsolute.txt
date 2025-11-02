@@ -1,0 +1,6 @@
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\MiBiblioteca\bin\Debug\MiBiblioteca.dll
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\MiBiblioteca\bin\Debug\MiBiblioteca.pdb
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\MiBiblioteca\obj\Debug\MiBiblioteca.csproj.AssemblyReference.cache
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\MiBiblioteca\obj\Debug\MiBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\MiBiblioteca\obj\Debug\MiBiblioteca.dll
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\MiBiblioteca\obj\Debug\MiBiblioteca.pdb

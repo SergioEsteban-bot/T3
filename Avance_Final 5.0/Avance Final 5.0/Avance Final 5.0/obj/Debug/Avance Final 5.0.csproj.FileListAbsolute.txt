@@ -1,0 +1,10 @@
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\Avance Final 5.0\bin\Debug\Avance Final 5.0.exe.config
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\Avance Final 5.0\bin\Debug\Avance Final 5.0.exe
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\Avance Final 5.0\bin\Debug\Avance Final 5.0.pdb
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\Avance Final 5.0\bin\Debug\MiBiblioteca.dll
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\Avance Final 5.0\bin\Debug\MiBiblioteca.pdb
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\Avance Final 5.0\obj\Debug\Avance Final 5.0.csproj.AssemblyReference.cache
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\Avance Final 5.0\obj\Debug\Avance Final 5.0.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\Avance Final 5.0\obj\Debug\Avance F.505E5823.Up2Date
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\Avance Final 5.0\obj\Debug\Avance Final 5.0.exe
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 5.0\Avance Final 5.0\Avance Final 5.0\obj\Debug\Avance Final 5.0.pdb
